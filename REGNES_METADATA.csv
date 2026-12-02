@@ -1,0 +1,21 @@
+key,value
+start_month,2019-11-01
+end_month,2026-12-01
+snapshot_date,2026-12-02
+method,RegNeS 2.0: canonical_content_publication_hour_v1
+rolling_window,"Month end minus one calendar year through month end, inclusive, as in VM"
+economic_threshold,econ_prob > 0.43
+sentiment,sum(sentiment_prob_1:5 * 1:5)
+regressions,Gaussian glm4; separate Econ/Other; region_month_year - 1 + Name.of.Newspaper
+orthogonalization,econ_sent ~ other_sent; scaled residuals across all common window effects
+counting_unit,text_ID plus UTC publication hour rounded as in new Daily; multiple regions retained
+index_country,Germany according to rss_db.xlsx
+statistics_scope,REGNES_STATS: all countries/feeds; actual publication day; no NLP/geo restriction
+provisional_month,Current month is incomplete; see REGNES_INDEX_MONTHS.csv
+geocoding,Existing rule-based nlp_locations and locations_info_with_nuts.rds; no Geo-NER replacement
+old_values,Entirely recomputed; no old index values appended; no historical equivalence assumed
+registry_md5,eef702cf139b2cfaab30f0787697ec14
+locations_md5,9361b4626bb43df467918abf55d85097
+R_version,R version 4.6.1 (2026-06-24)
+last_estimated_month,2026-11-01
+unestimated_months,2026-12-01

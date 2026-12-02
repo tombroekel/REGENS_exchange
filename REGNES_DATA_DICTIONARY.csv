@@ -1,0 +1,13 @@
+file,column,meaning
+regens_index_current_mw_1y.csv,NUTS_ID,Region identifier
+regens_index_current_mw_1y.csv,month,Target month represented by first day
+regens_index_current_mw_1y.csv,econ_sent,"Economic region-month fixed effect, not raw mean"
+regens_index_current_mw_1y.csv,other_sent,"Other-news region-month fixed effect, not raw mean"
+regens_index_current_mw_1y.csv,REGENS_NET,Scaled residual after orthogonalization across window effects
+regens_index_current_mw_1y.csv,n_news,Distinct content/publication-hour article units in region/month
+regens_index_current_mw_1y.csv,n_news_econ,Economic subset of n_news
+REGNES_STATS.csv,day,Actual UTC publication date
+REGNES_STATS.csv,daily_count,Distinct content/publication-hour article units per publication day across feeds
+REGNES_STATS.csv,n_feeds,Distinct nonmissing feed IDs that day
+REGNES_STATS.csv,cumulative_count,Cumulative daily_count; not globally unique text_IDs
+REGNES_INDEX_MONTHS.csv,provisional,TRUE means incomplete current month
