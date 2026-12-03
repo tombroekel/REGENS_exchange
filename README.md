@@ -1,8 +1,8 @@
 # RegNeS 2.0 index data
 
-This release replaces the previous index export with a full recalculation from the rebuilt RegNeS 2.0 database. It contains **31,745 region-month estimates from November 2019 through November 2026**. No previous index values were appended.
+The initial rebuilt release replaced the previous index export with a full recalculation from the rebuilt RegNeS 2.0 database. It contained **31,745 region-month estimates from November 2019 through November 2026**. No previous index values were appended.
 
-December 2026 is not included in the index: it had no valid target-month estimate in this calculation. Its open status is recorded in `REGNES_INDEX_MONTHS.csv`; no zero or carried-forward value has been inserted. The export timestamp is not the final estimated month.
+December 2026 was absent from that initial export because no valid target-month estimate was available. Current coverage and provisional status are recorded in `REGNES_METADATA.csv` and `REGNES_INDEX_MONTHS.csv`; no zero or carried-forward value is inserted for an unestimable month. The export timestamp is not the final estimated month.
 
 ## Files
 
@@ -32,4 +32,4 @@ The rebuilt data and counting concept are not numerically interchangeable with t
 
 Those comparison files are not identical to the immediately preceding Git version, which contained only June–November 2026. Previous Git versions remain available in repository history. For research, cite the particular commit and treat this replacement as a data-version change rather than silently splicing old and new monthly values.
 
-No database files, raw news archives, model weights, SMTP settings, credentials or runtime work files are distributed in this repository. This publication does not enable the server's automatic Git publishing.
+No database files, raw news archives, model weights, SMTP settings, credentials or runtime work files are distributed in this repository. Subsequent server updates publish the index and its metadata together after processing succeeds.
